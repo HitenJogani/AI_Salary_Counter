@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI Salary Estimator</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Know Your Worth 💰</h1>
+        <p>Upload your resume (PDF) to get a real-time, AI-driven salary estimate based on your skills and market trends.</p>
+
+        <form id="uploadForm">
+            <input type="file" id="resumeInput" accept=".pdf" required>
+            <button type="submit" id="submitBtn">Analyze Resume</button>
+        </form>
+
+        <div id="loading" class="hidden">Analyzing market data and your skills...</div>
+
+        <div id="resultContainer" class="hidden">
+            <h3>Analysis Result:</h3>
+            <pre id="resultText"></pre>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

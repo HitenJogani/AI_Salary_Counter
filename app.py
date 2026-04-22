@@ -7,9 +7,9 @@ import os
 app = Flask(__name__)
 CORS(app)
 
-# Replace with your actual Gemini API Key
-GOOGLE_API_KEY = "YOUR_API_KEY_HERE"
-genai.configure(api_key= "AIzaSyDolcNTSV9OC9jMjEgCbJioyxB5T_yaECY")
+# Fetch the API key securely from environment variables
+GOOGLE_API_KEY = os.environ.get("GOOGLE_API_KEY")
+genai.configure(api_key=GOOGLE_API_KEY)
 
 # Using Gemini 1.5 Flash for fast, accurate text analysis
 model = genai.GenerativeModel('gemini-2.5-flash')
